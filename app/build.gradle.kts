@@ -88,5 +88,5 @@ dependencies {
 
     testImplementation("junit:junit:4.13.2")
     // The Android SDK stubs have no org.json implementation, which unit tests need.
-    testImplementation("org.json:json:20240303")
+    testImplementation("org.json:json:20260814")
 }
